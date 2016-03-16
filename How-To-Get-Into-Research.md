@@ -1,5 +1,6 @@
 # This is a head-start to research:[FOR MORE READ MY BLOG POSTS AT MAGOOSH]
-I![Funny Research Cartoon](http://www.chrismadden.co.uk/cartoon-gallery/scientific-research-funding-cartoon/)f you want to pursue research and are at your wit’s end, this blog will do the job of helping clear your queries. I suggest you follow these steps, that I did, to come to a conclusion about which field I would like to pursue my research in. I call this Dream Mapping! (Because it is my dream to pursue research in the field of Computer Science. It works!) :)
+![Funny Research Cartoon](http://www.chrismadden.co.uk/cartoon-gallery/scientific-research-funding-cartoon/)
+If you want to pursue research and are at your wit’s end, this blog will do the job of helping clear your queries. I suggest you follow these steps, that I did, to come to a conclusion about which field I would like to pursue my research in. I call this Dream Mapping! (Because it is my dream to pursue research in the field of Computer Science. It works!) :)
 
 How to Choose a Research Topic for Graduate School
 
